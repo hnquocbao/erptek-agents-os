@@ -1,0 +1,9 @@
+{
+  "name": "erptek-paperclip-spike",
+  "private": true,
+  "description": "EAO-2 spike: pinned Paperclip install",
+  "dependencies": {
+    "node": "24.11.1",
+    "paperclipai": "2026.1023.0"
+  }
+}

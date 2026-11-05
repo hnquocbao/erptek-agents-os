@@ -1,0 +1,65 @@
+{
+  "base": "http://127.0.0.1:3101",
+  "checks": [
+    {
+      "name": "server runs in authenticated/private mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin has a session",
+      "ok": true,
+      "detail": "admin@erptek.test"
+    },
+    {
+      "name": "admin (member) can create/read the company",
+      "ok": true,
+      "detail": "id=0bf6e9d5-4c65-46a1-85df-9e6e05f75c52"
+    },
+    {
+      "name": "member reads company -> 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "non-member GET company -> 403",
+      "ok": true,
+      "detail": "HTTP 403 {\"error\":\"User does not have access to this company\"}"
+    },
+    {
+      "name": "non-member GET agents -> 403",
+      "ok": true,
+      "detail": "HTTP 403 {\"error\":\"User does not have access to this company\"}"
+    },
+    {
+      "name": "non-member GET issues -> 403",
+      "ok": true,
+      "detail": "HTTP 403 {\"error\":\"User does not have access to this company\"}"
+    },
+    {
+      "name": "non-member GET activity -> 403",
+      "ok": true,
+      "detail": "HTTP 403 {\"error\":\"User does not have access to this company\"}"
+    },
+    {
+      "name": "non-member GET costs -> 403",
+      "ok": true,
+      "detail": "HTTP 403 {\"error\":\"User does not have access to this company\"}"
+    },
+    {
+      "name": "non-member's company list is empty",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "non-member cannot create issues (403)",
+      "ok": true,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "unauthenticated request -> 401",
+      "ok": true,
+      "detail": "HTTP 401"
+    }
+  ]
+}

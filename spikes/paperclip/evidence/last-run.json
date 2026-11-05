@@ -1,0 +1,707 @@
+{
+  "run": "20261105065054",
+  "base": "http://127.0.0.1:3100",
+  "steps": {
+    "org": [
+      {
+        "id": "4c8e451d-f4bf-4e95-bb00-de0a4d98e72a",
+        "name": "Controller",
+        "role": "ceo",
+        "status": "idle",
+        "reports": [
+          {
+            "id": "f48f0e99-7094-40e3-bab6-ed23b94e5659",
+            "name": "Metered 20261105060536",
+            "role": "engineer",
+            "status": "idle",
+            "reports": []
+          },
+          {
+            "id": "8e2adb47-b833-4f21-9b00-abcac90a2272",
+            "name": "Metered 20261105060609",
+            "role": "engineer",
+            "status": "paused",
+            "reports": []
+          },
+          {
+            "id": "c671253a-89ed-4621-ac5b-7d8337404c2d",
+            "name": "Metered 20261105060507",
+            "role": "engineer",
+            "status": "idle",
+            "reports": []
+          },
+          {
+            "id": "0ffbde8b-110c-44e1-8a4b-9c8c1de90881",
+            "name": "Implementer",
+            "role": "engineer",
+            "status": "idle",
+            "reports": []
+          },
+          {
+            "id": "67569518-52cb-421c-bc3a-8492b3b663d2",
+            "name": "Staff brain",
+            "role": "researcher",
+            "status": "idle",
+            "reports": []
+          },
+          {
+            "id": "79344133-5679-4518-9d6d-786e4b97d389",
+            "name": "Staff brain (local)",
+            "role": "researcher",
+            "status": "idle",
+            "reports": []
+          }
+        ]
+      }
+    ],
+    "implementer_run_log": [
+      "[Implementer] woke: role=implementer reason=undefined task=undefined run=8b6ff7be-d7f2-41a6-949b-5d7df029365d",
+      "[Implementer] checkout ERP-101 -> HTTP 200",
+      "[Implementer] comment -> HTTP 201"
+    ],
+    "checkout_steal": {
+      "agent": "Controller",
+      "status": 409,
+      "body": "{\"error\":\"Issue checkout conflict\",\"details\":{\"issueId\":\"2669547f-4cbb-45ee-a906-6d8db482d0fe\",\"status\":\"in_progress\",\"assigneeAgentId\":\"0ffbde8b-110c-44e1-8a4b-9c8c1de90881\",\"checkoutRunId\":null,\"executionRunId\":null}}"
+    },
+    "checkout_race": [
+      {
+        "agent": "Controller",
+        "status": 409,
+        "body": "{\"error\":\"Issue checkout conflict\",\"details\":{\"issueId\":\"1c99d370-47c4-4d86-9a61-a23293a18989\",\"status\":\"in_progress\",\"assigneeAgentId\":\"0ffbde8b-110c-44e1-8a4b-9c8c1de90881\",\"checkoutRunId\":\"73c5e3dd-2185-4ff2-935b-b798109d24ab\",\"executionRunId\":\"73c5e3dd-2185-4ff2-935b-b798109d24ab\"}}"
+      },
+      {
+        "agent": "Implementer",
+        "status": 200,
+        "body": "{\"id\":\"1c99d370-47c4-4d86-9a61-a23293a18989\",\"companyId\":\"9a9e0b66-0fa1-4f02-b40d-0f90ecb45269\",\"conversationAgentId\":null,\"conversationUserId\":null,\"conversationState\":null,\"conversationSessionGeneration\":0,\"conversationBoundaryCommentId\":null,\"projectId\":null,\"projectWorkspaceId\":null,\"goalId\":\"e5c83871-6eea-4d40-8607-fe54c0281488\",\"parentId\":null,\"visibility\":\"open\",\"privacyRootIssueId\":null,\"p"
+      }
+    ],
+    "approval_gate_blocked": {
+      "status": "in_review",
+      "executionState": {
+        "status": "pending",
+        "monitor": null,
+        "reviewRequest": null,
+        "currentStageId": "5d88aa9b-3c61-4a37-a418-87173a0eaa1f",
+        "lastDecisionId": null,
+        "returnAssignee": {
+          "type": "agent",
+          "userId": null,
+          "agentId": "0ffbde8b-110c-44e1-8a4b-9c8c1de90881"
+        },
+        "currentStageType": "approval",
+        "completedStageIds": [],
+        "currentStageIndex": 0,
+        "currentParticipant": {
+          "type": "user",
+          "userId": "local-board",
+          "agentId": null
+        },
+        "lastDecisionOutcome": null,
+        "changesRequestedCount": 0
+      }
+    },
+    "approval_gate_released": {
+      "http": 200,
+      "status": "done",
+      "executionState": {
+        "status": "completed",
+        "monitor": null,
+        "reviewRequest": null,
+        "currentStageId": null,
+        "lastDecisionId": "9ef1803e-5fb0-405d-b3ed-a88f74ba9ddf",
+        "returnAssignee": {
+          "type": "agent",
+          "userId": null,
+          "agentId": "0ffbde8b-110c-44e1-8a4b-9c8c1de90881"
+        },
+        "currentStageType": null,
+        "completedStageIds": [
+          "5d88aa9b-3c61-4a37-a418-87173a0eaa1f"
+        ],
+        "currentStageIndex": null,
+        "currentParticipant": null,
+        "lastDecisionOutcome": "approved",
+        "changesRequestedCount": 0
+      }
+    },
+    "hire_blocked": {
+      "agentStatus": "pending_approval",
+      "approvalStatus": "pending",
+      "invokeHttp": 409,
+      "invokeBody": {
+        "error": "Agent is not invokable in its current state",
+        "details": {
+          "status": "pending_approval",
+          "reason": "pending_approval",
+          "invalidOrgChain": false,
+          "agentId": "691cfe24-5484-4fc9-bcfb-37f5672f9256",
+          "agentStatus": "pending_approval"
+        }
+      }
+    },
+    "hire_released": {
+      "http": 200,
+      "agentStatus": "idle"
+    },
+    "budget": [
+      {
+        "invocation": 1,
+        "invokeHttp": 202,
+        "agentStatus": "idle",
+        "pauseReason": null,
+        "spentCents": 3,
+        "budgetCents": 5
+      },
+      {
+        "invocation": 2,
+        "invokeHttp": 202,
+        "agentStatus": "paused",
+        "pauseReason": "budget",
+        "spentCents": 6,
+        "budgetCents": 5
+      },
+      {
+        "invocation": 3,
+        "invokeHttp": 409,
+        "error": "Agent is paused because its budget hard-stop was reached.",
+        "agentStatus": "paused",
+        "pauseReason": "budget",
+        "spentCents": 6,
+        "budgetCents": 5
+      }
+    ],
+    "costs_by_agent": [
+      {
+        "agentId": "8e2adb47-b833-4f21-9b00-abcac90a2272",
+        "agentName": "Metered 20261105060609",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "cherry-pop"
+        },
+        "agentStatus": "paused",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/cherry-pop/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "a1f32c7a-97b9-4740-806b-b57fb09baf1f",
+        "agentName": "Metered 20261105061352",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "coral-mint"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/coral-mint/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "107a4d1f-276c-4380-9043-5987ea09609e",
+        "agentName": "Metered 20261105060637",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "tangerine-cobalt"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/tangerine-cobalt/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "eedd821b-ab78-4982-85ef-fbe3fe0e209d",
+        "agentName": "Metered 20261105065054",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "electric-grove"
+        },
+        "agentStatus": "paused",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/electric-grove/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "5d620d84-f442-4af2-9246-2f3369e248c6",
+        "agentName": "Metered 20261105062124",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "deep-tide"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/deep-tide/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "fe7bd3e3-2884-4075-b1c8-78f707268e3a",
+        "agentName": "Metered 20261105060740",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "lime-lagoon"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/lime-lagoon/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "5f206aaa-6fdb-4ed0-8bb5-8b24bd92fde2",
+        "agentName": "Metered 20261105060722",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "bubblegum-sky"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/bubblegum-sky/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "202bbc26-be58-4101-a2e5-d0097f38beb6",
+        "agentName": "Metered 20261105060657",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "coral-current"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/coral-current/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "402d17d0-e3fd-44ef-9915-cd6bca217e52",
+        "agentName": "Metered 20261105061331",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "coral-current"
+        },
+        "agentStatus": "terminated",
+        "eventCount": 4,
+        "estimatedEventCount": 0,
+        "costCents": 6,
+        "costCentsExact": "6.0000000",
+        "inputTokens": 2000,
+        "cachedInputTokens": 0,
+        "outputTokens": 400,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/coral-current/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "67569518-52cb-421c-bc3a-8492b3b663d2",
+        "agentName": "Staff brain",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "deep-tide"
+        },
+        "agentStatus": "idle",
+        "eventCount": 75,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/deep-tide/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "4c8e451d-f4bf-4e95-bb00-de0a4d98e72a",
+        "agentName": "Controller",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "lime-lagoon"
+        },
+        "agentStatus": "idle",
+        "eventCount": 47,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/lime-lagoon/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "0ffbde8b-110c-44e1-8a4b-9c8c1de90881",
+        "agentName": "Implementer",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "cherry-pop"
+        },
+        "agentStatus": "idle",
+        "eventCount": 65,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/cherry-pop/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "79344133-5679-4518-9d6d-786e4b97d389",
+        "agentName": "Staff brain (local)",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "flamingo-jade"
+        },
+        "agentStatus": "idle",
+        "eventCount": 22,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/flamingo-jade/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "c671253a-89ed-4621-ac5b-7d8337404c2d",
+        "agentName": "Metered 20261105060507",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "tangerine-cobalt"
+        },
+        "agentStatus": "idle",
+        "eventCount": 3,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/tangerine-cobalt/rest.png?size=512&scale=1"
+      },
+      {
+        "agentId": "f48f0e99-7094-40e3-bab6-ed23b94e5659",
+        "agentName": "Metered 20261105060536",
+        "agentAppearance": {
+          "schemaVersion": 1,
+          "characterVersion": "cap-v1",
+          "paletteId": "solar-flare"
+        },
+        "agentStatus": "idle",
+        "eventCount": 3,
+        "estimatedEventCount": 0,
+        "costCents": 0,
+        "costCentsExact": "0.0000000",
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "apiRunCount": 0,
+        "subscriptionRunCount": 0,
+        "subscriptionCachedInputTokens": 0,
+        "subscriptionInputTokens": 0,
+        "subscriptionOutputTokens": 0,
+        "avatarUrl": "/api/agent-avatars/cap-v1/solar-flare/rest.png?size=512&scale=1"
+      }
+    ],
+    "activity_counts": {
+      "environment.lease_released": 12,
+      "cost.reported": 13,
+      "budget.hard_threshold_crossed": 1,
+      "environment.lease_acquired": 11,
+      "heartbeat.invoked": 5,
+      "budget.policy_upserted": 1,
+      "agent.created": 1,
+      "agent.identity.created": 2,
+      "agent.terminated": 1,
+      "company.updated": 3,
+      "approval.approved": 1,
+      "approval.created": 1,
+      "agent.hire_created": 1,
+      "issue.comment_added": 8,
+      "issue.updated": 3,
+      "issue.inbox_archived": 1,
+      "issue.recovery_action_resolved": 2,
+      "issue.checked_out": 5,
+      "issue.created": 5,
+      "agent.updated": 9,
+      "issue.disposition_repair_scheduled": 4,
+      "goal.created": 1
+    },
+    "activity_sample": [
+      {
+        "at": "2026-11-05T06:51:10.830Z",
+        "actor": "agent:eedd821b",
+        "action": "environment.lease_released",
+        "entity": "environment_lease:d50787b5"
+      },
+      {
+        "at": "2026-11-05T06:51:10.692Z",
+        "actor": "system:cost_acc",
+        "action": "cost.reported",
+        "entity": "cost_event:a314fca8"
+      },
+      {
+        "at": "2026-11-05T06:51:10.526Z",
+        "actor": "system:budget_s",
+        "action": "budget.hard_threshold_crossed",
+        "entity": "budget_incident:77dbeba3"
+      },
+      {
+        "at": "2026-11-05T06:51:10.526Z",
+        "actor": "agent:eedd821b",
+        "action": "cost.reported",
+        "entity": "cost_event:f25bf173"
+      },
+      {
+        "at": "2026-11-05T06:51:10.269Z",
+        "actor": "agent:eedd821b",
+        "action": "environment.lease_acquired",
+        "entity": "environment_lease:d50787b5"
+      },
+      {
+        "at": "2026-11-05T06:51:10.142Z",
+        "actor": "user:local-bo",
+        "action": "heartbeat.invoked",
+        "entity": "heartbeat_run:a3226156"
+      },
+      {
+        "at": "2026-11-05T06:51:08.330Z",
+        "actor": "agent:eedd821b",
+        "action": "environment.lease_released",
+        "entity": "environment_lease:fa01978e"
+      },
+      {
+        "at": "2026-11-05T06:51:08.089Z",
+        "actor": "system:cost_acc",
+        "action": "cost.reported",
+        "entity": "cost_event:d150541d"
+      },
+      {
+        "at": "2026-11-05T06:51:07.900Z",
+        "actor": "agent:eedd821b",
+        "action": "cost.reported",
+        "entity": "cost_event:bdd29deb"
+      },
+      {
+        "at": "2026-11-05T06:51:07.656Z",
+        "actor": "agent:eedd821b",
+        "action": "environment.lease_acquired",
+        "entity": "environment_lease:fa01978e"
+      },
+      {
+        "at": "2026-11-05T06:51:07.519Z",
+        "actor": "user:local-bo",
+        "action": "heartbeat.invoked",
+        "entity": "heartbeat_run:ee1d59e5"
+      },
+      {
+        "at": "2026-11-05T06:51:07.343Z",
+        "actor": "user:local-bo",
+        "action": "budget.policy_upserted",
+        "entity": "budget_policy:e40e7ca6"
+      }
+    ]
+  },
+  "health": {
+    "version": "2026.1023.0",
+    "deploymentMode": "local_trusted",
+    "exposure": "private"
+  },
+  "results": [
+    {
+      "name": "server is local_trusted (scenario precondition)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "company ERPTEK Delivery exists",
+      "ok": true,
+      "detail": "id=9a9e0b66-0fa1-4f02-b40d-0f90ecb45269 prefix=ERP"
+    },
+    {
+      "name": "reporting line Controller -> Implementer",
+      "ok": true,
+      "detail": "Implementer.reportsTo=Controller"
+    },
+    {
+      "name": "Controller woke on assignment and delegated a child issue",
+      "ok": true,
+      "detail": "ERP-101 assignee=Implementer:true"
+    },
+    {
+      "name": "Implementer checked out, commented, moved issue to in_review",
+      "ok": true,
+      "detail": "status=in_review comments=2"
+    },
+    {
+      "name": "Implementer checkout call returned 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "second checkout of an owned issue is refused with 409",
+      "ok": true,
+      "detail": "HTTP 409"
+    },
+    {
+      "name": "race: exactly one winner (200) and one 409",
+      "ok": true,
+      "detail": "409/200"
+    },
+    {
+      "name": "approval stage blocks the agent's 'done' (stays in_review/pending)",
+      "ok": true,
+      "detail": "status=in_review"
+    },
+    {
+      "name": "board approval releases the issue to done",
+      "ok": true,
+      "detail": "status=done"
+    },
+    {
+      "name": "hire is blocked pending approval (status pending_approval, invoke refused)",
+      "ok": true,
+      "detail": "status=pending_approval invoke=409"
+    },
+    {
+      "name": "board approval activates the hired agent",
+      "ok": true,
+      "detail": "status=idle"
+    },
+    {
+      "name": "run 1 and 2 accepted, usage recorded",
+      "ok": true,
+      "detail": "spent=6c"
+    },
+    {
+      "name": "agent paused at the limit (pauseReason=budget)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "3rd invocation refused (409)",
+      "ok": true,
+      "detail": "HTTP 409 Agent is paused because its budget hard-stop was reached."
+    },
+    {
+      "name": "activity log has entries for every action above",
+      "ok": true,
+      "detail": "14 expected actions present"
+    }
+  ]
+}
