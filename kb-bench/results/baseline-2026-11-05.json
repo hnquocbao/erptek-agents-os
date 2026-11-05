@@ -1,0 +1,7460 @@
+{
+ "date": "2026-11-05",
+ "n_docs": 49,
+ "n_chunks": 78,
+ "n_questions": 72,
+ "results": {
+  "bm25_raw": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.45370370370370366,
+     "recall@5": 0.7395833333333334,
+     "recall@10": 0.8263888888888888,
+     "hit@5": 0.8611111111111112,
+     "mrr@10": 0.7314814814814814
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.45333333333333337,
+     "recall@5": 0.7783333333333333,
+     "recall@10": 0.8966666666666667,
+     "hit@5": 0.88,
+     "mrr@10": 0.7443333333333334
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.08333333333333333,
+     "recall@5": 0.548611111111111,
+     "recall@10": 0.8055555555555555,
+     "hit@5": 0.75,
+     "mrr@10": 0.40902777777777777
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.42857142857142855,
+     "recall@5": 0.7857142857142857,
+     "recall@10": 0.7857142857142857,
+     "hit@5": 0.8571428571428571,
+     "mrr@10": 0.6785714285714286
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.15384615384615385,
+     "recall@5": 0.37179487179487175,
+     "recall@10": 0.5897435897435898,
+     "hit@5": 0.46153846153846156,
+     "mrr@10": 0.3403846153846154
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.45454545454545453,
+     "recall@5": 0.6515151515151515,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 0.8181818181818182,
+     "mrr@10": 0.7022727272727273
+    }
+   },
+   "latency_ms_p50": 0.034064499971009354,
+   "latency_ms_p95": 0.08565099994939374,
+   "index_s": 0.012134599999967577,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-2-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-6-vi",
+      "site-faq-2-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-3a-in-noi-bo",
+      "site-faq-2-vi"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.0,
+     "recall@5": 0.25,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-4-vi",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v07": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-principle-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-method-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "site-faq-5-vi",
+      "eao-adr-0005",
+      "site-faq-1-vi",
+      "site-faq-2-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "site-faq-3-vi"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-3-en",
+      "eao-adr-0005",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-4-hau-mai",
+      "site-faq-6-vi",
+      "site-method-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-hau-mai",
+      "site-aisle-prp-en",
+      "site-aisle-prp-vi",
+      "site-faq-4-en"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-en",
+      "site-faq-3-vi"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v24": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-2-nhan-don",
+      "hep-flow-4-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "site-aisle-adv-vi",
+      "site-faq-2-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-4-vi",
+      "site-faq-6-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v28": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-kb-vi",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-5-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-method-vi",
+      "hep-huong-dan-giao-hang",
+      "site-readiness-en",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-2-vi"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham",
+      "hep-flow-2-nhan-don",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v38": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-giao-hang",
+      "site-readiness-vi"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "eao-adr-0001",
+      "site-faq-1-en",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "site-faq-1-vi",
+      "hep-flow-4-hau-mai",
+      "site-faq-3-vi",
+      "site-readiness-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "eao-adr-0001",
+      "eao-adr-0006",
+      "site-principle-en",
+      "site-faq-2-en"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-vi",
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "site-faq-5-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "top5": [
+      "site-method-vi",
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "site-faq-4-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "top5": [
+      "eao-01-vision",
+      "hep-huong-dan-hau-mai",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "c04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0005",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-2-vi",
+      "site-method-vi",
+      "eao-01-vision"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0004",
+      "site-faq-3-en"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0007",
+      "site-readiness-en"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "eao-adr-0005",
+      "eao-adr-0006"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "eao-adr-0003",
+      "eao-adr-0004",
+      "eao-adr-0002"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0004",
+      "eao-adr-0001"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-faq-3-en"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0002",
+      "site-faq-2-en",
+      "eao-adr-0001"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "site-readiness-en",
+      "eao-01-vision",
+      "site-faq-2-en"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-method-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-faq-1-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en",
+      "site-readiness-en"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-faq-3-en",
+      "site-method-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "site-readiness-en",
+      "eao-adr-0003"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "site-method-en",
+      "eao-01-vision",
+      "site-principle-en"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-01-vision",
+      "hep-flow-4-hau-mai",
+      "site-faq-2-en",
+      "site-readiness-en"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "eao-adr-0001",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "site-faq-3-en",
+      "site-faq-1-en",
+      "site-faq-4-en"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-method-en",
+      "hep-flow-3b-gearment",
+      "site-aisle-adv-en",
+      "site-readiness-en",
+      "site-faq-2-en"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "site-method-en",
+      "site-readiness-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "eao-01-vision"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0003",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-readiness-en"
+     ]
+    }
+   }
+  },
+  "bm25_nodiac": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.5034722222222222,
+     "recall@5": 0.7824074074074074,
+     "recall@10": 0.8425925925925926,
+     "hit@5": 0.8888888888888888,
+     "mrr@10": 0.7950617283950617
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.5183333333333333,
+     "recall@5": 0.84,
+     "recall@10": 0.9133333333333333,
+     "hit@5": 0.92,
+     "mrr@10": 0.8198888888888889
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.34027777777777773,
+     "recall@5": 0.875,
+     "recall@10": 0.875,
+     "hit@5": 1.0,
+     "mrr@10": 0.7527777777777778
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.42857142857142855,
+     "recall@5": 0.7142857142857143,
+     "recall@10": 0.8571428571428571,
+     "hit@5": 0.8571428571428571,
+     "mrr@10": 0.6952380952380952
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.1794871794871795,
+     "recall@5": 0.41025641025641024,
+     "recall@10": 0.6153846153846154,
+     "hit@5": 0.46153846153846156,
+     "mrr@10": 0.4008547008547009
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.4696969696969697,
+     "recall@5": 0.6515151515151515,
+     "recall@10": 0.6818181818181818,
+     "hit@5": 0.8181818181818182,
+     "mrr@10": 0.7386363636363636
+    }
+   },
+   "latency_ms_p50": 0.04953500001647626,
+   "latency_ms_p95": 0.09091200001876132,
+   "index_s": 0.01822751400004563,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-6-vi"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.25,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-3a-in-noi-bo",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-adv-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-principle-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "site-method-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-faq-5-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-flow-4-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-flow-4-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-4-hau-mai",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-en",
+      "site-readiness-en"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v24": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-2-nhan-don",
+      "hep-flow-1-tao-san-pham",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-4-vi",
+      "site-faq-6-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v28": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "site-faq-5-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-hau-mai",
+      "site-faq-3-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-3-en",
+      "site-faq-2-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-vi",
+      "hep-huong-dan-giao-hang",
+      "site-readiness-vi"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v38": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-ty-gia-tu-dong",
+      "site-readiness-vi",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "eao-adr-0001",
+      "site-faq-1-en",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "site-faq-4-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-readiness-vi"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-readiness-vi",
+      "site-faq-5-vi",
+      "hep-quy-trinh-giao-hang",
+      "site-aisle-kb-vi",
+      "site-method-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "site-faq-3-en",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "top5": [
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "top5": [
+      "eao-01-vision",
+      "hep-huong-dan-hau-mai",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "c04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0005",
+      "site-readiness-vi"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "hep-huong-dan-tao-san-pham",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0003"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0004",
+      "site-faq-3-en"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0007",
+      "site-readiness-en"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "eao-adr-0005",
+      "eao-adr-0006"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "eao-adr-0003",
+      "eao-adr-0004",
+      "eao-adr-0002"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0004",
+      "eao-adr-0001"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0002"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0002",
+      "site-faq-2-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "site-readiness-en",
+      "eao-01-vision",
+      "site-faq-2-en"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-method-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en",
+      "site-faq-1-en",
+      "site-readiness-en"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-faq-3-en",
+      "site-readiness-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "site-readiness-en",
+      "eao-adr-0003"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "site-method-en",
+      "eao-01-vision",
+      "site-principle-en"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "eao-adr-0003",
+      "eao-01-vision",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-en"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-en",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-aisle-adv-en"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0001",
+      "site-faq-1-en",
+      "site-faq-4-en"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "site-method-en",
+      "site-aisle-adv-en",
+      "site-readiness-en",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "site-method-en",
+      "site-readiness-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "site-readiness-en",
+      "site-faq-2-en",
+      "eao-01-vision"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0002",
+      "eao-01-vision",
+      "eao-adr-0003",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-readiness-en"
+     ]
+    }
+   }
+  },
+  "bm25_qfold": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.5034722222222222,
+     "recall@5": 0.7939814814814814,
+     "recall@10": 0.8344907407407408,
+     "hit@5": 0.9027777777777778,
+     "mrr@10": 0.7881172839506173
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.505,
+     "recall@5": 0.8566666666666667,
+     "recall@10": 0.9033333333333333,
+     "hit@5": 0.94,
+     "mrr@10": 0.8076666666666666
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.2986111111111111,
+     "recall@5": 0.875,
+     "recall@10": 0.9166666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.6833333333333332
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.35714285714285715,
+     "recall@5": 0.8571428571428571,
+     "recall@10": 0.9285714285714286,
+     "hit@5": 1.0,
+     "mrr@10": 0.6357142857142858
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.23076923076923078,
+     "recall@5": 0.37179487179487175,
+     "recall@10": 0.532051282051282,
+     "hit@5": 0.46153846153846156,
+     "mrr@10": 0.4008547008547009
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.5,
+     "recall@5": 0.6515151515151515,
+     "recall@10": 0.678030303030303,
+     "hit@5": 0.8181818181818182,
+     "mrr@10": 0.7436868686868686
+    }
+   },
+   "latency_ms_p50": 0.061089999974228704,
+   "latency_ms_p95": 0.12221300005421654,
+   "index_s": 0.011957531000007293,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-2-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-tao-san-pham",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-method-vi"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-3a-in-noi-bo",
+      "site-faq-2-vi"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.25,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-principle-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-method-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "site-faq-3-vi"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-4-hau-mai",
+      "site-faq-6-vi",
+      "site-method-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-en",
+      "site-faq-3-vi"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v24": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-method-vi",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "site-aisle-adv-vi",
+      "site-faq-2-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-4-vi",
+      "site-faq-6-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-2-nhan-don"
+     ]
+    },
+    "v28": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-method-vi",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-en"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-ty-gia-tu-dong",
+      "site-aisle-adv-vi",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-3-en",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v38": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "hep-ty-gia-tu-dong",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0001",
+      "site-faq-1-en"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-tao-san-pham",
+      "site-readiness-vi"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-vi"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-vi",
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "site-faq-5-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-adv-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-method-vi",
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "top5": [
+      "eao-01-vision",
+      "hep-huong-dan-hau-mai",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "c04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0005",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-2-vi",
+      "site-method-vi",
+      "eao-01-vision"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0004",
+      "site-faq-3-en"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0007",
+      "site-readiness-en"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0005"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "eao-adr-0003",
+      "eao-adr-0004",
+      "eao-adr-0002"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0004",
+      "eao-adr-0001"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-faq-3-en"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0002",
+      "site-faq-2-en",
+      "eao-adr-0001"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "site-readiness-en",
+      "eao-01-vision",
+      "site-faq-2-en"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-method-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-aisle-adv-vi",
+      "site-faq-1-en",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-adv-en"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-faq-3-en",
+      "site-method-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "site-readiness-en",
+      "eao-adr-0003"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "site-method-en",
+      "eao-01-vision",
+      "site-principle-en"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.25,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "top5": [
+      "eao-adr-0003",
+      "eao-01-vision",
+      "hep-flow-4-hau-mai",
+      "site-faq-2-en",
+      "site-readiness-en"
+     ]
+    },
+    "x02": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "site-readiness-en",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "site-faq-3-en",
+      "site-faq-1-en",
+      "site-faq-4-en"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-method-en",
+      "hep-flow-3b-gearment",
+      "site-aisle-adv-en",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-en"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-ty-gia-tu-dong",
+      "site-method-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "eao-01-vision"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0003",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-readiness-en"
+     ]
+    }
+   }
+  },
+  "bm25_pyvi": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.4513888888888889,
+     "recall@5": 0.7314814814814814,
+     "recall@10": 0.7731481481481481,
+     "hit@5": 0.8472222222222222,
+     "mrr@10": 0.73125
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.44333333333333336,
+     "recall@5": 0.7866666666666667,
+     "recall@10": 0.84,
+     "hit@5": 0.88,
+     "mrr@10": 0.738
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.20833333333333334,
+     "recall@5": 0.5,
+     "recall@10": 0.625,
+     "hit@5": 0.6666666666666666,
+     "mrr@10": 0.44305555555555554
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.2857142857142857,
+     "recall@5": 0.7857142857142857,
+     "recall@10": 0.7857142857142857,
+     "hit@5": 0.8571428571428571,
+     "mrr@10": 0.619047619047619
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.10256410256410256,
+     "recall@5": 0.37179487179487175,
+     "recall@10": 0.4358974358974359,
+     "hit@5": 0.46153846153846156,
+     "mrr@10": 0.3269230769230769
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.4696969696969697,
+     "recall@5": 0.6060606060606061,
+     "recall@10": 0.6212121212121212,
+     "hit@5": 0.7727272727272727,
+     "mrr@10": 0.7159090909090909
+    }
+   },
+   "latency_ms_p50": 0.14459149997492204,
+   "latency_ms_p95": 0.3152310000587022,
+   "index_s": 0.33314108600006875,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-2-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-faq-2-vi"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-2-vi"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "site-faq-5-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-principle-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-aisle-kb-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-aisle-kb-vi",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "site-faq-3-vi",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-3-en",
+      "eao-adr-0005",
+      "site-faq-6-en",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-4-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-6-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-aisle-prp-en",
+      "site-aisle-prp-vi",
+      "site-faq-4-en",
+      "site-faq-4-vi",
+      "site-faq-3-vi"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-3a-in-noi-bo",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-en",
+      "site-faq-3-vi"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v24": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-2-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-flow-4-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "site-aisle-adv-vi",
+      "site-faq-2-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-3-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v28": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-kb-vi",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-faq-5-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-method-vi",
+      "site-readiness-en",
+      "hep-huong-dan-hau-mai",
+      "site-aisle-prp-en"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-1-tao-san-pham"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-2-nhan-don"
+     ]
+    },
+    "v38": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "site-faq-6-vi",
+      "hep-ty-gia-tu-dong",
+      "site-readiness-vi",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "eao-adr-0001",
+      "site-faq-1-en"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "site-principle-vi",
+      "site-aisle-prp-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-vi",
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "site-faq-4-vi",
+      "site-aisle-agt-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-method-vi",
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "eao-adr-0007",
+      "site-readiness-vi"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "eao-01-vision",
+      "hep-quy-trinh-hau-mai",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-6-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi"
+     ]
+    },
+    "c04": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-3-vi"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "hep-huong-dan-tao-san-pham",
+      "eao-01-vision",
+      "site-faq-2-vi",
+      "site-method-vi"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0001",
+      "site-faq-3-en",
+      "eao-adr-0004"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0007",
+      "site-readiness-en"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "site-faq-1-en",
+      "eao-adr-0005"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "eao-adr-0003",
+      "eao-adr-0004",
+      "eao-adr-0002"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0004",
+      "eao-adr-0001"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0002"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0002",
+      "site-faq-2-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "site-readiness-en",
+      "eao-01-vision",
+      "site-faq-2-en"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-method-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-faq-1-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-faq-3-en",
+      "site-method-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "site-readiness-en",
+      "site-aisle-adv-en"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "site-method-en",
+      "site-principle-en",
+      "eao-01-vision"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-01-vision",
+      "hep-flow-4-hau-mai",
+      "site-faq-2-en",
+      "eao-adr-0006"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "eao-adr-0001",
+      "site-faq-1-en"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-01-vision",
+      "site-faq-3-en",
+      "eao-adr-0001",
+      "site-faq-1-en",
+      "site-faq-4-en"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "site-method-en",
+      "site-aisle-adv-en",
+      "site-readiness-en",
+      "site-faq-2-en"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "site-method-en",
+      "site-readiness-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "eao-01-vision"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0003",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-faq-5-en"
+     ]
+    }
+   }
+  },
+  "bm25_underthesea": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.4305555555555556,
+     "recall@5": 0.7349537037037037,
+     "recall@10": 0.7986111111111112,
+     "hit@5": 0.8472222222222222,
+     "mrr@10": 0.7242283950617284
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.43333333333333335,
+     "recall@5": 0.7916666666666667,
+     "recall@10": 0.85,
+     "hit@5": 0.88,
+     "mrr@10": 0.7390000000000001
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.25,
+     "recall@5": 0.5208333333333334,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 0.6666666666666666,
+     "mrr@10": 0.5097222222222222
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.14285714285714285,
+     "recall@5": 0.7857142857142857,
+     "recall@10": 0.7857142857142857,
+     "hit@5": 0.8571428571428571,
+     "mrr@10": 0.5238095238095238
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.10256410256410256,
+     "recall@5": 0.37179487179487175,
+     "recall@10": 0.5384615384615384,
+     "hit@5": 0.46153846153846156,
+     "mrr@10": 0.33547008547008544
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.42424242424242425,
+     "recall@5": 0.6060606060606061,
+     "recall@10": 0.6818181818181818,
+     "hit@5": 0.7727272727272727,
+     "mrr@10": 0.6906565656565656
+    }
+   },
+   "latency_ms_p50": 0.22668749994636528,
+   "latency_ms_p95": 0.3635930000882581,
+   "index_s": 0.9846381410000049,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh",
+      "hep-flow-2-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.0,
+     "recall@5": 0.25,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-2-vi",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment",
+      "site-faq-5-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-3-vi"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-principle-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-readiness-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "site-readiness-vi"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-3-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-flow-3a-in-noi-bo",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "site-readiness-en"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-4-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-6-vi",
+      "site-readiness-vi",
+      "site-faq-1-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-aisle-prp-en",
+      "site-aisle-prp-vi",
+      "site-faq-4-en",
+      "site-faq-4-vi",
+      "site-faq-3-vi"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-3a-in-noi-bo",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-prp-en",
+      "site-faq-3-vi"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v24": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-2-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "site-aisle-adv-vi",
+      "site-faq-2-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-3-vi",
+      "site-faq-4-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v28": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-kb-vi",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-faq-5-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-en",
+      "site-method-vi",
+      "site-aisle-prp-en",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-1-tao-san-pham"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v35": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-flow-1-tao-san-pham",
+      "hep-flow-2-nhan-don",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v38": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-2-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "site-faq-6-vi",
+      "hep-ty-gia-tu-dong",
+      "site-readiness-vi",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "eao-adr-0001",
+      "site-faq-1-en",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "site-principle-vi",
+      "eao-adr-0001",
+      "eao-adr-0006"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-readiness-vi",
+      "site-method-vi",
+      "site-faq-5-vi",
+      "site-aisle-kb-vi",
+      "site-faq-3-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-method-vi",
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "eao-adr-0007",
+      "site-readiness-vi"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "eao-01-vision",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-6-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi"
+     ]
+    },
+    "c04": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "eao-adr-0004",
+      "hep-quy-trinh-tao-san-pham",
+      "eao-adr-0003",
+      "site-faq-3-vi"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-2-vi",
+      "eao-01-vision",
+      "site-method-vi"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "eao-adr-0004",
+      "eao-adr-0003"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-faq-3-en",
+      "eao-adr-0007",
+      "eao-adr-0001"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0001",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-faq-1-en",
+      "eao-adr-0005"
+     ]
+    },
+    "e04": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0001",
+      "eao-adr-0005",
+      "eao-adr-0002",
+      "eao-adr-0004"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0001",
+      "eao-adr-0004"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0001"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "site-readiness-en",
+      "eao-adr-0003",
+      "site-faq-2-en",
+      "eao-01-vision"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-aisle-prp-en",
+      "site-readiness-en",
+      "site-faq-3-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-faq-1-en",
+      "site-aisle-adv-en",
+      "site-aisle-prp-en",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-method-en",
+      "site-readiness-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "eao-adr-0003",
+      "site-readiness-en"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "eao-01-vision",
+      "site-principle-en",
+      "site-method-en"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "eao-adr-0006",
+      "site-faq-4-en",
+      "eao-adr-0003",
+      "eao-01-vision"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-readiness-en",
+      "eao-adr-0001",
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "site-faq-1-en"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "site-faq-4-en",
+      "site-faq-1-en",
+      "eao-adr-0005"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "site-aisle-adv-en",
+      "site-method-en",
+      "site-readiness-en",
+      "site-faq-2-en"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-4-hau-mai",
+      "site-readiness-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "site-aisle-agt-en"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0004",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-faq-5-en"
+     ]
+    }
+   }
+  },
+  "tfidf_char": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.4965277777777778,
+     "recall@5": 0.787037037037037,
+     "recall@10": 0.8576388888888888,
+     "hit@5": 0.8888888888888888,
+     "mrr@10": 0.7916446208112875
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.49833333333333335,
+     "recall@5": 0.8683333333333333,
+     "recall@10": 0.91,
+     "hit@5": 0.94,
+     "mrr@10": 0.8088888888888889
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.46527777777777773,
+     "recall@5": 0.8958333333333334,
+     "recall@10": 0.9166666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.875
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.42857142857142855,
+     "recall@5": 0.8571428571428571,
+     "recall@10": 0.9285714285714286,
+     "hit@5": 1.0,
+     "mrr@10": 0.7857142857142857
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.2948717948717949,
+     "recall@5": 0.5576923076923077,
+     "recall@10": 0.7115384615384616,
+     "hit@5": 0.6153846153846154,
+     "mrr@10": 0.5188034188034188
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.49242424242424243,
+     "recall@5": 0.6022727272727273,
+     "recall@10": 0.7386363636363636,
+     "hit@5": 0.7727272727272727,
+     "mrr@10": 0.7524531024531025
+    }
+   },
+   "latency_ms_p50": 0.9939969999663845,
+   "latency_ms_p95": 1.2073770000142758,
+   "index_s": 0.12562861600008546,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.3333333333333333,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "site-faq-3-vi",
+      "site-faq-1-vi",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-6-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-4-vi",
+      "site-method-vi"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-method-vi",
+      "site-faq-4-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.25,
+     "recall@5": 0.75,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-4-vi",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-faq-4-vi",
+      "site-faq-2-vi",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "hep-flow-3a-in-noi-bo",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v10": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "site-principle-vi",
+      "site-method-vi",
+      "hep-ty-gia-tu-dong",
+      "site-aisle-kb-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v11": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-readiness-vi",
+      "site-method-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "site-aisle-adv-vi",
+      "site-faq-2-vi",
+      "site-method-vi"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-faq-5-vi",
+      "site-method-vi",
+      "site-readiness-vi",
+      "site-aisle-adv-vi"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "site-faq-4-vi",
+      "site-faq-3-vi",
+      "site-faq-6-vi",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-1-vi",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-faq-1-vi",
+      "site-readiness-vi",
+      "site-faq-6-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "site-readiness-vi",
+      "hep-huong-dan-giao-hang",
+      "site-method-vi",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "site-aisle-prp-en",
+      "site-faq-2-en"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-3b-gearment",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v24": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tiep-nhan-don",
+      "site-readiness-vi",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-4-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "site-readiness-vi",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v28": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-aisle-kb-vi",
+      "site-faq-5-vi",
+      "site-method-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-readiness-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-faq-6-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v32": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-1-vi"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi",
+      "site-faq-1-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-vi",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v38": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-agt-vi"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-3b-gearment",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "site-aisle-adv-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "site-faq-1-en",
+      "site-faq-3-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "site-aisle-prp-vi",
+      "site-faq-2-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "site-readiness-vi",
+      "site-aisle-prp-vi",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "top5": [
+      "site-faq-5-vi",
+      "site-readiness-vi",
+      "site-faq-4-vi",
+      "site-method-vi",
+      "site-faq-1-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-readiness-vi",
+      "site-method-vi",
+      "site-aisle-agt-vi",
+      "site-aisle-adv-vi",
+      "site-faq-3-vi"
+     ]
+    },
+    "c01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "site-aisle-kb-vi",
+      "site-faq-4-vi",
+      "site-method-vi",
+      "site-aisle-agt-vi"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "eao-adr-0001",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-readiness-vi",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-1-vi",
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "c04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "eao-adr-0005",
+      "site-method-vi",
+      "eao-adr-0002"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "eao-adr-0002",
+      "eao-adr-0003",
+      "eao-01-vision",
+      "site-faq-1-vi"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "site-aisle-kb-en",
+      "eao-01-vision",
+      "eao-adr-0004",
+      "site-faq-5-en"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.14285714285714285,
+     "top5": [
+      "site-faq-4-en",
+      "eao-adr-0002",
+      "site-faq-3-en",
+      "site-readiness-en",
+      "eao-01-vision"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0001",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-aisle-prp-en",
+      "site-faq-4-en"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0004",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "eao-adr-0003"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "site-faq-3-en",
+      "eao-adr-0003",
+      "eao-adr-0001",
+      "site-faq-2-en"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-adr-0002",
+      "eao-01-vision",
+      "eao-adr-0005"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0003",
+      "eao-adr-0001",
+      "eao-adr-0002"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "site-aisle-kb-en",
+      "eao-01-vision",
+      "eao-adr-0007"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-aisle-adv-en",
+      "site-aisle-kb-en",
+      "site-aisle-agt-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "site-faq-3-en",
+      "site-method-en",
+      "site-aisle-prp-en",
+      "site-readiness-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-faq-2-en",
+      "site-aisle-adv-en",
+      "eao-adr-0004",
+      "site-readiness-en"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-readiness-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "eao-adr-0003",
+      "site-readiness-en"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-principle-en",
+      "site-method-en",
+      "site-faq-2-en",
+      "site-faq-1-en"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.25,
+     "recall@10": 0.25,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "eao-adr-0006",
+      "eao-adr-0003",
+      "eao-01-vision",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "top5": [
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "site-readiness-en",
+      "site-aisle-kb-en",
+      "site-faq-3-en"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-faq-4-en",
+      "eao-adr-0005",
+      "eao-adr-0004",
+      "eao-adr-0001",
+      "eao-adr-0003"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-flow-4-hau-mai",
+      "site-readiness-en",
+      "site-method-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "eao-adr-0001",
+      "site-faq-1-vi",
+      "site-faq-6-vi"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "top5": [
+      "eao-adr-0004",
+      "site-faq-2-en",
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-4-en"
+     ]
+    }
+   }
+  },
+  "hybrid_bm25_char": {
+   "status": "ok",
+   "slices": {
+    "all": {
+     "n": 72,
+     "recall@1": 0.5104166666666666,
+     "recall@5": 0.7951388888888888,
+     "recall@10": 0.8622685185185186,
+     "hit@5": 0.8888888888888888,
+     "mrr@10": 0.8148478835978836
+    },
+    "lang:vi": {
+     "n": 50,
+     "recall@1": 0.5183333333333333,
+     "recall@5": 0.865,
+     "recall@10": 0.9166666666666667,
+     "hit@5": 0.94,
+     "mrr@10": 0.8411904761904762
+    },
+    "no_diacritic": {
+     "n": 12,
+     "recall@1": 0.5069444444444444,
+     "recall@5": 0.8541666666666666,
+     "recall@10": 0.9166666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.875
+    },
+    "typo": {
+     "n": 7,
+     "recall@1": 0.42857142857142855,
+     "recall@5": 0.8571428571428571,
+     "recall@10": 0.9285714285714286,
+     "hit@5": 1.0,
+     "mrr@10": 0.7857142857142857
+    },
+    "cross_lingual": {
+     "n": 13,
+     "recall@1": 0.21794871794871795,
+     "recall@5": 0.5384615384615384,
+     "recall@10": 0.7115384615384616,
+     "hit@5": 0.5384615384615384,
+     "mrr@10": 0.44890109890109886
+    },
+    "lang:en": {
+     "n": 22,
+     "recall@1": 0.49242424242424243,
+     "recall@5": 0.6363636363636364,
+     "recall@10": 0.7386363636363636,
+     "hit@5": 0.7727272727272727,
+     "mrr@10": 0.7549783549783551
+    }
+   },
+   "latency_ms_p50": 1.110025000002679,
+   "latency_ms_p95": 1.3018449999435688,
+   "index_s": 0.13173682799993003,
+   "per_query": {
+    "v01": {
+     "recall@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v02": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-6-vi",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-method-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v04": {
+     "recall@1": 0.25,
+     "recall@5": 0.75,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v06": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-flow-3b-gearment",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-3a-in-noi-bo",
+      "hep-flow-3b-gearment"
+     ]
+    },
+    "v09": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "site-aisle-adv-vi",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v10": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-principle-vi",
+      "hep-ty-gia-tu-dong",
+      "site-method-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v11": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v12": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v13": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "site-faq-5-vi",
+      "site-readiness-vi",
+      "site-method-vi",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v14": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-flow-1-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v15": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v16": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "site-faq-3-vi",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don"
+     ]
+    },
+    "v17": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v18": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-flow-4-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v19": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-1-vi"
+     ]
+    },
+    "v20": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh",
+      "hep-flow-4-hau-mai"
+     ]
+    },
+    "v21": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-3a-in-noi-bo"
+     ]
+    },
+    "v22": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "site-aisle-prp-en",
+      "hep-huong-dan-tao-san-pham",
+      "site-readiness-en"
+     ]
+    },
+    "v23": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v24": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-ty-gia-tu-dong",
+      "hep-flow-2-nhan-don",
+      "hep-quy-trinh-hau-mai"
+     ]
+    },
+    "v25": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi"
+     ]
+    },
+    "v26": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-4-vi",
+      "hep-quy-trinh-tiep-nhan-don",
+      "site-faq-6-vi"
+     ]
+    },
+    "v27": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don",
+      "hep-quy-trinh-hau-mai",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v28": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "site-aisle-kb-vi",
+      "hep-brd-etsy-da-kenh",
+      "site-faq-5-vi",
+      "site-method-vi",
+      "site-readiness-vi"
+     ]
+    },
+    "v29": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "hep-huong-dan-hau-mai",
+      "site-faq-6-vi"
+     ]
+    },
+    "v30": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-brd-etsy-da-kenh",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "v31": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang",
+      "hep-flow-2-nhan-don",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v32": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-1-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-ty-gia-tu-dong"
+     ]
+    },
+    "v33": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham",
+      "site-faq-2-vi",
+      "site-faq-3-en",
+      "site-readiness-vi"
+     ]
+    },
+    "v34": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v35": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v36": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-flow-3a-in-noi-bo",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "v37": {
+     "recall@1": 0.0,
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-hau-mai",
+      "hep-quy-trinh-giao-hang",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-giao-hang"
+     ]
+    },
+    "v38": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-huong-dan-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-giao-hang"
+     ]
+    },
+    "v39": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "top5": [
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-giao-hang",
+      "hep-quy-trinh-hau-mai",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v40": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-5-vi",
+      "site-readiness-vi",
+      "hep-ty-gia-tu-dong",
+      "site-aisle-adv-vi",
+      "hep-brd-etsy-da-kenh"
+     ]
+    },
+    "v41": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-1-vi",
+      "site-faq-6-vi",
+      "site-faq-1-en",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "v42": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-3-vi",
+      "site-faq-4-vi",
+      "hep-quy-trinh-tao-san-pham",
+      "hep-brd-etsy-da-kenh",
+      "site-faq-2-vi"
+     ]
+    },
+    "v43": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-vi",
+      "site-method-vi",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tao-san-pham"
+     ]
+    },
+    "v44": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "site-readiness-vi",
+      "site-faq-5-vi",
+      "hep-quy-trinh-giao-hang",
+      "site-faq-4-vi",
+      "site-method-vi"
+     ]
+    },
+    "v45": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-vi",
+      "site-readiness-vi",
+      "site-aisle-agt-vi",
+      "hep-huong-dan-tao-san-pham",
+      "site-faq-3-en"
+     ]
+    },
+    "c01": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "top5": [
+      "site-aisle-kb-vi",
+      "site-method-vi",
+      "site-faq-4-vi",
+      "eao-adr-0007",
+      "site-readiness-vi"
+     ]
+    },
+    "c02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.14285714285714285,
+     "top5": [
+      "hep-ty-gia-tu-dong",
+      "hep-quy-trinh-hau-mai",
+      "eao-01-vision",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "c03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "site-readiness-vi",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-tiep-nhan-don",
+      "hep-huong-dan-hau-mai"
+     ]
+    },
+    "c04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "eao-adr-0005",
+      "site-readiness-vi",
+      "eao-adr-0002"
+     ]
+    },
+    "c05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0006",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "eao-adr-0003",
+      "hep-huong-dan-tao-san-pham"
+     ]
+    },
+    "e01": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0007",
+      "eao-01-vision",
+      "eao-adr-0004",
+      "eao-adr-0001",
+      "site-faq-3-en"
+     ]
+    },
+    "e02": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "top5": [
+      "eao-adr-0002",
+      "site-faq-3-en",
+      "eao-01-vision",
+      "site-readiness-en",
+      "site-faq-4-en"
+     ]
+    },
+    "e03": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0001",
+      "eao-adr-0002",
+      "eao-adr-0005",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e04": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0005",
+      "eao-adr-0001",
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "eao-adr-0002"
+     ]
+    },
+    "e05": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0002",
+      "site-faq-3-en",
+      "eao-adr-0003",
+      "eao-adr-0001",
+      "eao-01-vision"
+     ]
+    },
+    "e06": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0003",
+      "eao-adr-0006",
+      "eao-01-vision",
+      "eao-adr-0002",
+      "site-faq-3-en"
+     ]
+    },
+    "e07": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-01-vision",
+      "eao-adr-0007",
+      "eao-adr-0002",
+      "site-faq-2-en",
+      "eao-adr-0001"
+     ]
+    },
+    "e08": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0003",
+      "eao-01-vision",
+      "site-readiness-en",
+      "eao-adr-0007"
+     ]
+    },
+    "e09": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-6-en",
+      "site-faq-1-en",
+      "site-aisle-adv-en",
+      "site-readiness-en",
+      "site-aisle-prp-en"
+     ]
+    },
+    "e10": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-2-en",
+      "site-method-en",
+      "site-faq-3-en",
+      "eao-01-vision",
+      "site-readiness-en"
+     ]
+    },
+    "e11": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-faq-4-en",
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "site-faq-1-en",
+      "site-readiness-en"
+     ]
+    },
+    "e12": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-aisle-adv-en",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "eao-adr-0006",
+      "site-faq-3-en"
+     ]
+    },
+    "e13": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-method-en",
+      "eao-01-vision",
+      "eao-adr-0005",
+      "site-readiness-en",
+      "eao-adr-0003"
+     ]
+    },
+    "e14": {
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "site-readiness-en",
+      "site-faq-2-en",
+      "site-method-en",
+      "site-principle-en",
+      "eao-01-vision"
+     ]
+    },
+    "x01": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.25,
+     "hit@5": 0.0,
+     "mrr@10": 0.14285714285714285,
+     "top5": [
+      "hep-flow-4-hau-mai",
+      "eao-adr-0003",
+      "eao-01-vision",
+      "eao-adr-0006",
+      "site-readiness-en"
+     ]
+    },
+    "x02": {
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "top5": [
+      "site-readiness-en",
+      "site-aisle-adv-en",
+      "site-faq-2-en",
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tiep-nhan-don"
+     ]
+    },
+    "x03": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-faq-4-en",
+      "eao-adr-0001",
+      "eao-adr-0005",
+      "eao-01-vision",
+      "site-faq-1-en"
+     ]
+    },
+    "x04": {
+     "recall@1": 0.3333333333333333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-flow-3b-gearment",
+      "hep-huong-dan-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-quy-trinh-giao-hang",
+      "site-method-en"
+     ]
+    },
+    "x05": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-hau-mai",
+      "hep-huong-dan-hau-mai",
+      "hep-flow-4-hau-mai",
+      "site-method-en",
+      "site-readiness-en"
+     ]
+    },
+    "x06": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "top5": [
+      "site-readiness-en",
+      "eao-adr-0001",
+      "site-faq-2-en",
+      "eao-adr-0005",
+      "site-faq-3-en"
+     ]
+    },
+    "x07": {
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "top5": [
+      "eao-adr-0004",
+      "eao-adr-0002",
+      "eao-01-vision",
+      "site-faq-2-en",
+      "site-method-en"
+     ]
+    },
+    "x08": {
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "top5": [
+      "hep-quy-trinh-giao-hang",
+      "hep-huong-dan-tao-san-pham",
+      "hep-flow-3a-in-noi-bo",
+      "hep-huong-dan-giao-hang",
+      "eao-01-vision"
+     ]
+    }
+   }
+  }
+ }
+}

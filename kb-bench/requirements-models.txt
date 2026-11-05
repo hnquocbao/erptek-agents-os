@@ -1,0 +1,4 @@
+# Only needed on a box that can reach Hugging Face (see run_models.sh).
+# On a CPU-only box install torch from the CPU index first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=3.0
