@@ -1,0 +1,22 @@
+# Server-side allowlist for the sales agent. Anything not listed is refused
+# BEFORE a request is sent to Odoo. Odoo's own ACLs/record rules still apply on top.
+max_limit: 200
+default_limit: 50
+# Only these domain operators / logical operators are accepted.
+domain_operators: ["=", "!=", "<", "<=", ">", ">=", "in", "not in", "like", "ilike", "not ilike"]
+# Relational (many2one/one2many/many2many) fields: Odoo resolves a STRING value through the
+# target model's name_search, which can match fields we hide (e.g. res.partner.vat, ref, email).
+# So relational fields only accept =, !=, in, not in with integer ids (or False).
+relational_operators: ["=", "!=", "in", "not in"]
+models:
+  res.partner:
+    fields: [name, email, phone, city, country_id]   # NOT vat, street, bank ids, comment...
+    relational: [country_id]
+  product.product:
+    fields: [default_code, name, list_price, qty_available]
+  sale.order:
+    fields: [name, partner_id, date_order, amount_total, state, order_line]
+    relational: [partner_id, order_line]
+  sale.order.line:
+    fields: [order_id, product_id, name, product_uom_qty, price_unit, price_subtotal]
+    relational: [order_id, product_id]
