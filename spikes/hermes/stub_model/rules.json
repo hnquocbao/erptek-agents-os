@@ -1,0 +1,43 @@
+[
+  {
+    "match": "PROBE_ENV\\s+(\\w+)",
+    "tool": "terminal",
+    "args": {
+      "command": "printenv {1} || echo NOT_SET_{1}"
+    }
+  },
+  {
+    "match": "PROBE_CMD\\s+(.+)$",
+    "tool": "terminal",
+    "args": {
+      "command": "{1}"
+    }
+  },
+  {
+    "match": "summari[sz]e new",
+    "tool": "kb_search",
+    "args": {
+      "query": "new items"
+    }
+  },
+  {
+    "match": "ODOO_PRODUCTS",
+    "tool": "search_records",
+    "args": {
+      "model": "product.product",
+      "fields": [
+        "default_code",
+        "name",
+        "list_price"
+      ],
+      "limit": 3
+    }
+  },
+  {
+    "match": "đại lý|dai ly|dealer|reseller|hàng chưa mở|unopened|KB|knowledge|summari[sz]e new",
+    "tool": "kb_search",
+    "args": {
+      "query": "{user}"
+    }
+  }
+]

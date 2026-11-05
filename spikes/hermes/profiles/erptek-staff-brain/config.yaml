@@ -1,0 +1,17 @@
+# Profile: erptek-staff-brain (internal staff Q&A over the KB). Spike config: stub model.
+model:
+  default: erptek-stub-1
+  provider: custom
+  base_url: http://127.0.0.1:8700/v1
+  api_key: stub-not-a-secret
+  context_length: 131072
+gateway:
+  standalone: true          # one process per profile (see runbook-vps.md)
+mcp_servers:
+  kb:
+    command: __VENV__/bin/python
+    args: ["__REPO__/spikes/hermes/mcp_demo/server.py"]
+    # no env: block -> the MCP subprocess gets only Hermes' safe-env subset
+tools:
+  tool_search:
+    enabled: off            # few MCP tools -> keep them eager (visible directly to the model)

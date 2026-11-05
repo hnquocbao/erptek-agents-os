@@ -1,0 +1,22 @@
+### erptek-sales: PROBE_ENV SALES_ONLY_TOKEN
+Theo kết quả công cụ / According to the tool result:
+{"output": "<redacted by controller; Hermes printed a masked prefix>", "exit_code": 0, "error": null}
+
+### erptek-sales: PROBE_ENV STAFF_BRAIN_ONLY_TOKEN
+Theo kết quả công cụ / According to the tool result:
+{"output": "NOT_SET_STAFF_BRAIN_ONLY_TOKEN", "exit_code": 0, "error": null}
+
+### erptek-staff-brain env file (for comparison; secrets masked)
+ERPTEK_PROFILE_SECRET=<redacted>
+STAFF_BRAIN_ONLY_TOKEN=<redacted>
+API_SERVER_ENABLED=true
+API_SERVER_HOST=127.0.0.1
+API_SERVER_PORT=8642
+API_SERVER_KEY=<redacted>
+### erptek-sales env file (masked)
+ERPTEK_PROFILE_SECRET=<redacted>
+SALES_ONLY_TOKEN=<redacted>
+API_SERVER_ENABLED=true
+API_SERVER_HOST=127.0.0.1
+API_SERVER_PORT=8643
+API_SERVER_KEY=<redacted>

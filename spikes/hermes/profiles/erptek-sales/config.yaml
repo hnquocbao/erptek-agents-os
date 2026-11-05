@@ -1,0 +1,19 @@
+# Profile: erptek-sales (sales-ops assistant). Spike config: stub model.
+model:
+  default: erptek-stub-1
+  provider: custom
+  base_url: http://127.0.0.1:8700/v1
+  api_key: stub-not-a-secret
+  context_length: 131072
+gateway:
+  standalone: true
+mcp_servers:
+  kb:
+    command: __VENV__/bin/python
+    args: ["__REPO__/spikes/hermes/mcp_demo/server.py"]
+  odoo_sales:             # OPTIONAL: read-only Odoo MCP from ../../odoo-mcp (own venv; reads its own .env)
+    command: __REPO__/odoo-mcp/.venv/bin/python
+    args: ["-m", "odoo_mcp"]
+tools:
+  tool_search:
+    enabled: off            # few MCP tools -> keep them eager (visible directly to the model)

@@ -1,0 +1,3 @@
+stub_model/requests.jsonl
+__pycache__/
+.pytest_cache/
