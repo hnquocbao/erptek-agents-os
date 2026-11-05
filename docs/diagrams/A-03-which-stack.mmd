@@ -1,0 +1,11 @@
+flowchart TB
+  S["Readiness assessment result"]:::human --> Q1{"Already on<br/>Odoo?"}
+  Q1 -->|yes| A1["Install bridge module<br/>+ odoo-mcp on their Odoo"]:::sys
+  Q1 -->|no| Q2{"Needs an ERP,<br/>and Odoo fits?"}
+  Q2 -->|yes| A2["Implement Odoo 19 CE<br/>BRD/SRS · modules · UAT · cutover"]:::sys
+  Q2 -->|no| Q3{"Their system<br/>has an API?"}
+  Q3 -->|yes| A3["Connector: MISA, KiotViet,<br/>Haravan, Sheets, SAP B1"]:::guard
+  Q3 -->|no| A4["Recommend a system<br/>with an API"]:::human
+  A1 --> K["Knowledge engine<br/>+ role packs on top"]:::agent
+  A2 --> K
+  A3 --> K

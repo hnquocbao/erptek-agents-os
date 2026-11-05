@@ -1,0 +1,14 @@
+sequenceDiagram
+  autonumber
+  actor PM as CTO / PM
+  participant J as Jira
+  participant S as Sync (Jira clerk)
+  participant P as Paperclip
+  participant A as Agents
+  PM->>J: plan story + acceptance criteria
+  S->>P: create issue "EAO-xx"
+  P->>A: heartbeat, atomic checkout
+  A->>P: comments, artifacts, cost
+  S->>J: In Review + PR link
+  PM->>J: accept
+  S->>J: Done + commit + verification

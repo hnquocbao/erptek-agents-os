@@ -1,0 +1,15 @@
+flowchart TB
+  CEO["CEO · board"]:::human --> CTO["CTO · board<br/>approves plans and hires"]:::human
+  CTO --> CTRL["Controller<br/>claude_local · Opus"]:::agent
+  CTO --> OPS["Ops session<br/>dev box / VPS"]:::agent
+  BUD["Budget per project<br/>alert 80% · stop 100%"]:::guard -.-> CTRL
+  subgraph SON["Sonnet · build and review"]
+    direction TB
+    IMP["Implementer"]:::agent ~~~ ODEV["Odoo developer"]:::agent ~~~ MIG["Odoo migrator"]:::agent ~~~ REV["Reviewer"]:::agent ~~~ BA["BA writer (VI)"]:::agent
+  end
+  subgraph HAI["Haiku · mechanical"]
+    direction TB
+    SC["Scout"]:::agent ~~~ CHK["Checker"]:::agent ~~~ TR["Translator"]:::agent ~~~ JC["Jira clerk"]:::agent ~~~ UAT["UAT runner"]:::agent
+  end
+  CTRL --> SON
+  CTRL --> HAI

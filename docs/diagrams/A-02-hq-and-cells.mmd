@@ -1,0 +1,35 @@
+flowchart TB
+  subgraph HQ["ERPTEK HQ"]
+    direction LR
+    WEB["erptek.net<br/>/api/lead"]:::sys
+    PC["Paperclip<br/>control plane"]:::guard
+    HA["Hermes staff<br/>assistants"]:::agent
+    FAC["Delivery factory<br/>+ CI"]:::agent
+    GW["MCP gateway"]:::guard
+    OHQ["ERPTEK Odoo<br/>CRM · Project · Invoicing"]:::sys
+    KHQ["HQ knowledge<br/>engine"]:::sys
+    PC --> HA
+    PC --> FAC
+    HA --> GW
+    GW --> OHQ
+    GW --> KHQ
+    WEB --> OHQ
+  end
+  subgraph C1["Client cell A · Odoo"]
+    direction TB
+    HC1["Hermes role<br/>containers"]:::agent
+    MC1["MCP servers"]:::guard
+    SR1["Client Odoo<br/>+ bridge"]:::sys
+    KC1["Client knowledge<br/>engine"]:::sys
+    HC1 --> MC1 --> SR1
+    HC1 --> KC1
+  end
+  subgraph C2["Client cell B · other ERP"]
+    direction TB
+    HC2["Hermes role<br/>containers"]:::agent
+    MC2["Connectors<br/>MISA · KiotViet"]:::guard
+    SR2["Client's existing<br/>ERP"]:::sys
+    HC2 --> MC2 --> SR2
+  end
+  HQ <-->|"deploys go down · only health, versions, cost come up"| C1
+  HQ <-->|"deploys go down · only health, versions, cost come up"| C2

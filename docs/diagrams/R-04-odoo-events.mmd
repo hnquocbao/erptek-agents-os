@@ -1,0 +1,13 @@
+sequenceDiagram
+  autonumber
+  participant O as Odoo rule
+  participant B as Bridge
+  participant H as AR assistant
+  actor F as Finance owner
+  O->>B: invoice overdue 15 days
+  B->>H: signed webhook (retries, dead-letter)
+  H->>B: draft reminder (VI)
+  B-->>F: approval request
+  F->>B: approve
+  H->>B: execute_approved
+  B-->>F: email sent from Odoo

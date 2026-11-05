@@ -1,0 +1,16 @@
+flowchart TB
+  P["1 · Scope and sign"]:::human
+  P --> I["2 · Interviews<br/>owner + 3–6 staff"]:::human
+  P --> DI["3 · System and<br/>data inventory"]:::human
+  I --> T["Transcribe, tag<br/>to framework"]:::agent
+  DI --> DP["data-profiler<br/>read-only checks"]:::agent
+  T --> PM["4 · Process maps<br/>drafted"]:::agent
+  DP --> OP["5 · Opportunities ranked<br/>by effort and value"]:::agent
+  PM --> OP
+  OP --> RV["Consultant + CTO review"]:::human
+  RV --> RO["6 · Readout to owner"]:::human
+  RO --> NX{"Next aisle"}
+  NX --> PRP["PRP"]:::sys
+  NX --> KB["KB"]:::sys
+  NX --> AGT["AGT"]:::sys
+  NX --> STOP["Stop"]:::sys

@@ -1,0 +1,11 @@
+flowchart TB
+  VS1["VS1 · Lead → qualified opportunity"]:::human --> VS2["VS2 · Readiness assessment (ADV)"]:::human
+  VS2 --> D{"Owner decision<br/>at readout"}
+  D -->|data not ready| VS3["VS3 · Data & workflow readiness (PRP)<br/>Odoo if chosen"]:::sys
+  D -->|data ready| VS4["VS4 · Second brain (KB)"]:::sys
+  D -->|stop| X["Close, keep in touch"]:::human
+  VS3 --> VS4
+  VS4 --> VS5["VS5 · Agent assistants (AGT)<br/>one role, measured pilot"]:::agent
+  VS5 --> VS6["VS6 · Run & improve<br/>managed service"]:::guard
+  VS6 -->|quarterly re-check| VS2
+  VS7["VS7 · ERPTEK internal ops<br/>dogfood of every engine"]:::agent -.-> VS1

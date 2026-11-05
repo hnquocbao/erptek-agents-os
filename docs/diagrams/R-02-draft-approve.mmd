@@ -1,0 +1,17 @@
+sequenceDiagram
+  autonumber
+  participant H as Hermes
+  participant M as odoo-mcp
+  participant O as Odoo + bridge
+  actor A as Approver
+  H->>M: draft_quotation(...)
+  M->>O: draft order + approval request (hash)
+  O-->>A: activity + one-time link
+  A->>O: Approve
+  H->>M: execute_approved(id)
+  M->>O: re-read, compare hash
+  alt unchanged and approved
+    M->>O: confirm order
+  else changed or expired
+    M-->>H: refused, ask again
+  end

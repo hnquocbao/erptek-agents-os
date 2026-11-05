@@ -1,0 +1,13 @@
+flowchart TB
+  P1["1 · Pick<br/>Controller (Opus)"]:::human --> P2["2 · Scout<br/>Haiku"]:::agent
+  P2 --> P3["3 · Brief<br/>Controller"]:::human
+  P3 --> P4["4 · Build<br/>Implementer / Odoo dev (Sonnet)"]:::agent
+  P4 --> P5{"5 · Check<br/>Checker (Haiku)"}
+  P5 -->|FAIL| P4
+  P5 -->|PASS| P6{"6 · Review<br/>Reviewer (Sonnet)"}
+  P6 -->|changes| P4
+  P6 -->|pass| P7["7 · Verify<br/>diff · 390/1440 px · VI copy"]:::human
+  P7 --> P8["8 · Land<br/>commit EAO-xx · PR"]:::human
+  P8 --> P9["9 · Record<br/>Jira clerk"]:::agent
+  P9 --> P10["10 · Learn<br/>learnings.md"]:::human
+  P10 --> P11["11 · Deploy<br/>pipeline · ops verifies"]:::sys

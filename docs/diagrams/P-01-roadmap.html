@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>EAO roadmap</title>
+<!-- Source for P-01. Rendered to rendered/P-01-roadmap.png by tools/render-diagrams.cjs. Weeks start Thu 5 Nov 2026. -->
+<style>
+  body { margin: 0; background: #fff; font: 15px/1.3 Helvetica, Arial, sans-serif; color: #141414 }
+  .chart { display: inline-block; padding: 24px }
+  h1 { font-size: 18px; margin: 0 0 4px }
+  p.note { margin: 0 0 14px; color: #3d403e; font-size: 13px }
+  .grid { display: grid; grid-template-columns: 260px repeat(18, 34px); align-items: center; row-gap: 6px }
+  .row { grid-column: 1 / -1; display: grid; grid-template-columns: 260px repeat(18, 34px); align-items: center; background: linear-gradient(90deg, transparent 260px, #f3f4f4 260px) }
+  .row > .lab { grid-column: 1 }
+  .wk { font-size: 11px; color: #5a5f5d; text-align: center; border-left: 1px solid #d6d9d8; padding-bottom: 4px }
+  .sec { grid-column: 1 / -1; font-weight: 700; font-size: 14px; margin-top: 10px; padding: 4px 6px; background: #f2c200; border: 1.5px solid #141414 }
+  .lab { padding-right: 10px; white-space: nowrap }
+  .lab code { font: 12px ui-monospace, Menlo, monospace; color: #3d403e }
+  .bar { height: 20px; border: 1.5px solid #2f5c86; background: #cfe0f2; border-radius: 2px }
+  .bar.p0 { background: #f6d3c4; border-color: #d9531c }
+  .bar.p3 { background: #eceeed; border-color: #5a5f5d }
+  .ms { justify-self: center; width: 14px; height: 14px; transform: rotate(45deg); background: #141414 }
+  .lane { grid-column: 2 / -1; height: 1px }
+</style>
+<div class="chart" id="chart">
+  <h1>EAO roadmap: targets, re-plan after Phase 0</h1>
+  <p class="note">One column = one week, starting 5 Nov 2026. Bars are target windows, not commitments.</p>
+  <div class="grid">
+    <div></div>
+    <div class="wk">5 Nov</div><div class="wk">12</div><div class="wk">19</div><div class="wk">26</div><div class="wk">3 Dec</div><div class="wk">10</div><div class="wk">17</div><div class="wk">24</div><div class="wk">31</div><div class="wk">7 Jan</div><div class="wk">14</div><div class="wk">21</div><div class="wk">28</div><div class="wk">4 Feb</div><div class="wk">11</div><div class="wk">18</div><div class="wk">25</div><div class="wk">4 Mar</div>
+
+    <div class="sec">Phase 0 · Decide</div>
+    <div class="row"><div class="lab">Spikes <code>EAO-2…5</code></div><div class="bar p0" style="grid-column: 2 / span 2"></div></div>
+    <div class="row"><div class="lab">ADR + pricing decision <code>EAO-6/7</code></div><div class="ms" style="grid-column: 4"></div></div>
+
+    <div class="sec">Phase 1 · HQ dogfood</div>
+    <div class="row"><div class="lab">Paperclip HQ <code>EAO-8</code></div><div class="bar" style="grid-column: 4 / span 3"></div></div>
+    <div class="row"><div class="lab">HQ Odoo + leads <code>EAO-47/52</code></div><div class="bar" style="grid-column: 4 / span 3"></div></div>
+    <div class="row"><div class="lab">Hermes role packs <code>EAO-14</code></div><div class="bar" style="grid-column: 4 / span 4"></div></div>
+    <div class="row"><div class="lab">Delivery factory <code>EAO-41</code></div><div class="bar" style="grid-column: 5 / span 4"></div></div>
+    <div class="row"><div class="lab">Odoo bridge + MCP <code>EAO-27</code></div><div class="bar" style="grid-column: 4 / span 5"></div></div>
+    <div class="row"><div class="lab">Knowledge engine <code>EAO-20</code></div><div class="bar" style="grid-column: 4 / span 6"></div></div>
+    <div class="row"><div class="lab">Governance + PDPL <code>EAO-72</code></div><div class="bar" style="grid-column: 4 / span 6"></div></div>
+
+    <div class="sec">Phase 2 · Client cell v1</div>
+    <div class="row"><div class="lab">Assessment product <code>EAO-56</code></div><div class="bar" style="grid-column: 10 / span 4"></div></div>
+    <div class="row"><div class="lab">Cell template <code>EAO-61</code></div><div class="bar" style="grid-column: 10 / span 5"></div></div>
+    <div class="row"><div class="lab">Evals + cost <code>EAO-78</code></div><div class="bar" style="grid-column: 11 / span 5"></div></div>
+    <div class="row"><div class="lab">Non-Odoo connectors <code>EAO-35</code></div><div class="bar" style="grid-column: 11 / span 6"></div></div>
+    <div class="row"><div class="lab">Client role packs <code>EAO-66</code></div><div class="bar" style="grid-column: 12 / span 6"></div></div>
+
+    <div class="sec">Phase 3 · Scale</div>
+    <div class="row"><div class="lab">Managed service <code>EAO-82</code></div><div class="bar p3" style="grid-column: 18 / span 2"></div></div>
+  </div>
+</div>

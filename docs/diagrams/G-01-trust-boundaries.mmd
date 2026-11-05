@@ -1,0 +1,15 @@
+flowchart TB
+  EM["Untrusted input<br/>email · group chats · web · documents"]:::guard
+  subgraph CONT["Hermes container · egress allowlist"]
+    AG["Assistant<br/>one profile, own secrets"]:::agent
+  end
+  AL["MCP allowlist<br/>models · fields · tools · ids only on relations"]:::guard
+  DR["Writes become drafts"]:::guard
+  APR["Human approval<br/>+ payload hash"]:::human
+  RR["Odoo record rules<br/>agent user, no admin"]:::sys
+  EM --> AG
+  AG --> AL
+  AL -->|read| RR
+  AL -->|write| DR --> APR --> RR
+  BUDGET["Spend cap per key"]:::guard -.-> AG
+  EVAL["Injection tests in CI"]:::guard -.-> AL

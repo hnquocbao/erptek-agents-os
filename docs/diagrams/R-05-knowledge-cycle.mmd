@@ -1,0 +1,12 @@
+flowchart TB
+  SRC["Sources<br/>Drive · Confluence · Odoo · file drop"]:::sys --> ING["Ingest<br/>version · VI-aware chunks · mask personal data"]:::sys
+  ING --> BIN["Bin<br/>code · owner · freshness · access"]:::sys
+  BIN --> IDX["Hybrid index<br/>BM25 + vectors + reranker"]:::sys
+  IDX --> ANS["Cited answers<br/>to assistants"]:::agent
+  ANS --> PROP["Agent proposes<br/>an update"]:::agent
+  PROP --> OWN{"Owner<br/>accepts?"}
+  OWN -->|yes| BIN
+  BIN --> DUE{"Past<br/>freshness date?"}
+  DUE -->|yes| TASK["Task to the<br/>bin owner"]:::human
+  TASK --> BIN
+  EV["Nightly gold-set evals"]:::guard -.-> IDX

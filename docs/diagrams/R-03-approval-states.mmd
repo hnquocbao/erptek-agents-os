@@ -1,0 +1,12 @@
+stateDiagram-v2
+  [*] --> pending: agent requests
+  pending --> approved: approver accepts
+  pending --> rejected: approver declines
+  pending --> expired: deadline passes
+  approved --> executed: hash matches
+  approved --> failed: hash mismatch / error
+  approved --> expired: not executed in time
+  rejected --> [*]
+  expired --> [*]
+  executed --> [*]
+  failed --> [*]

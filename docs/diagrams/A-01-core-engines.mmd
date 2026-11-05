@@ -1,0 +1,35 @@
+flowchart TB
+  HU["People · owners, approvers, bin owners"]:::human
+  CH["Channels · Zalo, Telegram, email, Odoo chatter"]:::sys
+  subgraph CP["1 · Control plane"]
+    PC["Paperclip<br/>tasks · approvals · budgets · audit"]:::guard
+  end
+  subgraph RT["2 · Agent runtime"]
+    direction LR
+    H["Hermes<br/>role assistants"]:::agent
+    CC["Claude Code<br/>engineering agents"]:::agent
+    DF["6 · Delivery<br/>factory"]:::agent
+    CC --> DF
+  end
+  subgraph KN["3 · Knowledge engine"]
+    KB["bins · citations · access<br/>kb-mcp"]:::sys
+  end
+  subgraph IN["4 · Integration engine"]
+    direction LR
+    OM["erptek-odoo-mcp"]:::guard
+    CN["Connectors<br/>MISA · KiotViet · Sheets"]:::guard
+  end
+  subgraph SR["Systems of record"]
+    direction LR
+    OD["Odoo 19 CE<br/>+ agent bridge"]:::sys
+    OT["Client ERP<br/>or spreadsheets"]:::sys
+  end
+  GV["5 · Governance · identity, audit, cost, evals, PDPL"]:::guard
+  HU --> CP
+  CH --> RT
+  CP --> RT
+  RT --> KN
+  RT --> IN
+  IN --> SR
+  HU -->|approves writes| SR
+  GV -.-> CP

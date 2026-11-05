@@ -1,0 +1,11 @@
+flowchart TB
+  F["Visitor submits form<br/>or readiness check (EN/VI)"]:::sys --> API["/api/lead<br/>validate · captcha · store first"]:::guard
+  API --> CRM["Odoo CRM lead (HQ)"]:::sys
+  API --> ML["Email notice<br/>Resend · mail.erptek.net"]:::sys
+  CRM --> R["sales-researcher<br/>drafts lead brief with sources"]:::agent
+  R --> L["Sales lead reviews brief"]:::human
+  L --> S["sales-assistant drafts<br/>reply and time slots"]:::agent
+  S --> L2["Sales lead sends reply"]:::human
+  L2 --> C["Consultant runs<br/>discovery call"]:::human
+  C --> N["Notes summariser"]:::agent
+  N --> O["Opportunity created<br/>VS2 proposed"]:::human

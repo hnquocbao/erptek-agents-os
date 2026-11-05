@@ -1,0 +1,16 @@
+sequenceDiagram
+  autonumber
+  actor U as Staff (Zalo)
+  participant H as Hermes profile
+  participant K as kb-mcp
+  participant M as odoo-mcp
+  participant O as Odoo
+  U->>H: Can distributor X return unopened stock?
+  H->>K: search(query, caller's groups)
+  K-->>H: LEG-02 · Distributor agreement §7.2
+  H->>M: get_record(res.partner, X)
+  M->>M: allowlist check
+  M->>O: read with agent key
+  O-->>M: terms (record rules applied)
+  M-->>H: terms
+  H-->>U: Yes, 30 days. Source: LEG-02 §7.2
